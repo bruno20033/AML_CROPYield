@@ -1,0 +1,26 @@
+\begin{table}[h]
+\centering
+\footnotesize
+\caption{Performance by crop on the strict post-cutoff OOD slice (2024). Reference model (TimesFM\_simple) highlighted. Bold = best per (crop, metric) column.}
+\label{tab:A:oodstrict}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Maize} & \multicolumn{3}{c}{Wheat} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Model & nRMSE (\%) & MAPE (\%) & MAE (t/ha) & nRMSE (\%) & MAPE (\%) & MAE (t/ha) \\
+\midrule
+\multicolumn{7}{l}{\itshape Foundation Model (Zero-Shot)} \\
+\rowcolor{gray!15} TimesFM\_simple & \textbf{18.85} & \textbf{20.07} & \textbf{1.39} & \textbf{17.33} & 15.89 & \textbf{0.69} \\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\itshape Baseline} \\
+AverageYieldModel & 21.18 & 20.99 & 1.77 & 26.68 & 23.40 & 1.22 \\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\itshape Machine Learning} \\
+SklearnRidgeYieldOnly & 19.62 & 21.47 & 1.41 & 17.68 & \textbf{15.27} & 0.73 \\
+\addlinespace[2pt]
+SklearnRFYieldOnly & 19.72 & 21.45 & 1.43 & 18.63 & 16.72 & 0.77 \\
+\addlinespace[2pt]
+XGBoostYieldOnly & 19.75 & 21.39 & 1.41 & 19.30 & 18.17 & 0.82 \\
+\bottomrule
+\end{tabular}
+\end{table}

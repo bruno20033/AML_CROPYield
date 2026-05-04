@@ -1,0 +1,2 @@
+crop,country_code,model,normalized_rmse,mape,r2
+wheat,AU,TimesFM_simple,39.1819,0.455,0.2061

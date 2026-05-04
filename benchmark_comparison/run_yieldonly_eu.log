@@ -1,0 +1,788 @@
+
+========================================================================
+  [  1/46]  maize_AT
+========================================================================
+ See https://github.com/google-research/timesfm/blob/master/README.md for updated APIs.
+DEBUG:2026-04-18 20:30:49,724:jax._src.path:37: etils.epath was not found. Using pathlib for file I/O.
+Loaded PyTorch TimesFM, likely because python version is 3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0].
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 12192.74it/s]
+  OK  in 0.52 min
+
+========================================================================
+  [  2/46]  maize_BE
+========================================================================
+  [expanding] Dataset maize_BE has only 10 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [  3/46]  maize_BG
+========================================================================
+  OK  in 0.40 min
+
+========================================================================
+  [  4/46]  maize_CZ
+========================================================================
+  OK  in 0.52 min
+
+========================================================================
+  [  5/46]  maize_DE
+========================================================================
+  OK  in 5.38 min
+
+========================================================================
+  [  6/46]  maize_DK
+========================================================================
+  [expanding] Dataset maize_DK has only 10 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [  7/46]  maize_EE
+========================================================================
+  [expanding] Dataset maize_EE has only 0 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [  8/46]  maize_EL
+========================================================================
+  OK  in 0.15 min
+
+========================================================================
+  [  9/46]  maize_ES
+========================================================================
+  OK  in 1.80 min
+
+========================================================================
+  [ 10/46]  maize_FI
+========================================================================
+  [expanding] Dataset maize_FI has only 0 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [ 11/46]  maize_FR
+========================================================================
+  OK  in 2.68 min
+
+========================================================================
+  [ 12/46]  maize_HR
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+  OK  in 0.16 min
+
+========================================================================
+  [ 13/46]  maize_HU
+========================================================================
+  OK  in 0.90 min
+
+========================================================================
+  [ 14/46]  maize_IE
+========================================================================
+  [expanding] Dataset maize_IE has only 0 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [ 15/46]  maize_IT
+========================================================================
+  OK  in 3.05 min
+
+========================================================================
+  [ 16/46]  maize_LT
+========================================================================
+  OK  in 0.48 min
+
+========================================================================
+  [ 17/46]  maize_LV
+========================================================================
+  [expanding] Dataset maize_LV has only 0 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [ 18/46]  maize_NL
+========================================================================
+  OK  in 0.18 min
+
+========================================================================
+  [ 19/46]  maize_PL
+========================================================================
+  OK  in 0.77 min
+
+========================================================================
+  [ 20/46]  maize_PT
+========================================================================
+  OK  in 0.38 min
+
+========================================================================
+  [ 21/46]  maize_RO
+========================================================================
+  OK  in 1.57 min
+
+========================================================================
+  [ 22/46]  maize_SE
+========================================================================
+  [expanding] Dataset maize_SE has only 10 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [ 23/46]  maize_SK
+========================================================================
+  OK  in 0.12 min
+
+========================================================================
+  [ 24/46]  wheat_AT
+========================================================================
+  OK  in 0.44 min
+
+========================================================================
+  [ 25/46]  wheat_BE
+========================================================================
+  OK  in 0.49 min
+
+========================================================================
+  [ 26/46]  wheat_BG
+========================================================================
+  [expanding] Dataset wheat_BG has only 10 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [ 27/46]  wheat_CZ
+========================================================================
+  OK  in 0.56 min
+
+========================================================================
+  [ 28/46]  wheat_DE
+========================================================================
+  OK  in 10.45 min
+
+========================================================================
+  [ 29/46]  wheat_DK
+========================================================================
+  OK  in 0.32 min
+
+========================================================================
+  [ 30/46]  wheat_EE
+========================================================================
+  OK  in 0.34 min
+
+========================================================================
+  [ 31/46]  wheat_EL
+========================================================================
+  OK  in 1.11 min
+
+========================================================================
+  [ 32/46]  wheat_ES
+========================================================================
+  OK  in 1.10 min
+
+========================================================================
+  [ 33/46]  wheat_FI
+========================================================================
+  OK  in 0.47 min
+
+========================================================================
+  [ 34/46]  wheat_FR
+========================================================================
+  OK  in 2.78 min
+
+========================================================================
+  [ 35/46]  wheat_HR
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+  OK  in 0.09 min
+
+========================================================================
+  [ 36/46]  wheat_HU
+========================================================================
+  OK  in 0.62 min
+
+========================================================================
+  [ 37/46]  wheat_IE
+========================================================================
+  [expanding] Dataset wheat_IE has only 5 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  [ 38/46]  wheat_IT
+========================================================================
+  OK  in 2.22 min
+
+========================================================================
+  [ 39/46]  wheat_LT
+========================================================================
+  OK  in 0.51 min
+
+========================================================================
+  [ 40/46]  wheat_LV
+========================================================================
+  OK  in 0.25 min
+
+========================================================================
+  [ 41/46]  wheat_NL
+========================================================================
+  OK  in 0.47 min
+
+========================================================================
+  [ 42/46]  wheat_PL
+========================================================================
+  OK  in 0.65 min
+
+========================================================================
+  [ 43/46]  wheat_PT
+========================================================================
+  OK  in 0.33 min
+
+========================================================================
+  [ 44/46]  wheat_RO
+========================================================================
+  OK  in 0.79 min
+
+========================================================================
+  [ 45/46]  wheat_SE
+========================================================================
+  OK  in 0.61 min
+
+========================================================================
+  [ 46/46]  wheat_SK
+========================================================================
+  [expanding] Dataset wheat_SK has only 2 years but min_train_years=10. No testable folds.
+  OK  in 0.00 min
+
+========================================================================
+  Run summary
+========================================================================
+  completed : 46   skipped : 0   failed : 0
+  ok       maize_AT          0.52 min
+  ok       maize_BE          0.00 min
+  ok       maize_BG          0.40 min
+  ok       maize_CZ          0.52 min
+  ok       maize_DE          5.38 min
+  ok       maize_DK          0.00 min
+  ok       maize_EE          0.00 min
+  ok       maize_EL          0.15 min
+  ok       maize_ES          1.80 min
+  ok       maize_FI          0.00 min
+  ok       maize_FR          2.68 min
+  ok       maize_HR          0.16 min
+  ok       maize_HU          0.90 min
+  ok       maize_IE          0.00 min
+  ok       maize_IT          3.05 min
+  ok       maize_LT          0.48 min
+  ok       maize_LV          0.00 min
+  ok       maize_NL          0.18 min
+  ok       maize_PL          0.77 min
+  ok       maize_PT          0.38 min
+  ok       maize_RO          1.57 min
+  ok       maize_SE          0.00 min
+  ok       maize_SK          0.12 min
+  ok       wheat_AT          0.44 min
+  ok       wheat_BE          0.49 min
+  ok       wheat_BG          0.00 min
+  ok       wheat_CZ          0.56 min
+  ok       wheat_DE         10.45 min
+  ok       wheat_DK          0.32 min
+  ok       wheat_EE          0.34 min
+  ok       wheat_EL          1.11 min
+  ok       wheat_ES          1.10 min
+  ok       wheat_FI          0.47 min
+  ok       wheat_FR          2.78 min
+  ok       wheat_HR          0.09 min
+  ok       wheat_HU          0.62 min
+  ok       wheat_IE          0.00 min
+  ok       wheat_IT          2.22 min
+  ok       wheat_LT          0.51 min
+  ok       wheat_LV          0.25 min
+  ok       wheat_NL          0.47 min
+  ok       wheat_PL          0.65 min
+  ok       wheat_PT          0.33 min
+  ok       wheat_RO          0.79 min
+  ok       wheat_SE          0.61 min
+  ok       wheat_SK          0.00 min
+
+  TOTAL wall-clock: 43.67 min
+
+========================================================================
+  Table 1 — TimesFM models (median over LOYO folds)
+========================================================================
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+ crop country_code          model normalized_rmse mape     r2
+maize           AT TimesFM_simple           14.24 0.12   0.14
+maize           BG TimesFM_simple           19.96 0.18  -0.61
+maize           CZ TimesFM_simple           22.40 0.22 -13.52
+maize           DE TimesFM_simple           16.90 0.14  -0.37
+maize           EL TimesFM_simple           14.20 0.19   0.75
+maize           ES TimesFM_simple           11.19 0.09   0.90
+maize           FR TimesFM_simple           15.65 0.15   0.30
+maize           HR TimesFM_simple           22.54 0.22  -0.20
+maize           HU TimesFM_simple           15.74 0.14   0.04
+maize           IT TimesFM_simple           19.77 0.12   0.67
+maize           LT TimesFM_simple           31.18 0.28  -0.82
+maize           NL TimesFM_simple           32.39 0.31  -1.05
+maize           PL TimesFM_simple           13.81 0.12  -0.33
+maize           PT TimesFM_simple           10.79 0.07   0.92
+maize           RO TimesFM_simple           28.42 0.25  -1.09
+maize           SK TimesFM_simple           25.08 0.23  -2.91
+wheat           AT TimesFM_simple           16.85 0.13   0.19
+wheat           BE TimesFM_simple            8.04 0.06   0.49
+wheat           CZ TimesFM_simple            9.93 0.09  -2.69
+wheat           DE TimesFM_simple           11.56 0.10   0.29
+wheat           DK TimesFM_simple           11.18 0.10  -4.22
+wheat           EE TimesFM_simple           27.41 0.26  -7.96
+wheat           EL TimesFM_simple           15.54 0.10   0.56
+wheat           ES TimesFM_simple           30.03 0.27   0.44
+wheat           FI TimesFM_simple           11.87 0.11   0.28
+wheat           FR TimesFM_simple           12.18 0.11   0.77
+wheat           HR TimesFM_simple            5.15 0.04   0.93
+wheat           HU TimesFM_simple           13.81 0.13  -0.43
+wheat           IT TimesFM_simple           14.65 0.10   0.82
+wheat           LT TimesFM_simple           21.53 0.19  -0.41
+wheat           LV TimesFM_simple           11.74 0.11   0.33
+wheat           NL TimesFM_simple            6.24 0.05   0.53
+wheat           PL TimesFM_simple            8.84 0.07   0.74
+wheat           PT TimesFM_simple           14.52 0.10   0.73
+wheat           RO TimesFM_simple           16.03 0.13  -0.32
+wheat           SE TimesFM_simple           15.36 0.14  -0.06
+
+  -> /home/sant6886/cybench/AgML-CY-Bench/benchmark_comparison/01_timesfm_results.csv
+
+========================================================================
+  Table 2 — live yield-only baselines (apples-to-apples vs TimesFM)
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+ crop country_code                 model normalized_rmse mape     r2
+maize           AT    SklearnRFYieldOnly           13.18 0.12  -0.38
+maize           AT SklearnRidgeYieldOnly           13.42 0.12  -0.02
+maize           AT      XGBoostYieldOnly           12.59 0.10  -0.43
+maize           BG    SklearnRFYieldOnly           20.61 0.16  -0.12
+maize           BG SklearnRidgeYieldOnly           22.75 0.20  -0.78
+maize           BG      XGBoostYieldOnly           19.60 0.17  -0.49
+maize           CZ    SklearnRFYieldOnly           21.45 0.17 -15.35
+maize           CZ SklearnRidgeYieldOnly           24.86 0.25 -17.27
+maize           CZ      XGBoostYieldOnly           21.86 0.19 -15.54
+maize           DE    SklearnRFYieldOnly           18.20 0.15  -0.27
+maize           DE SklearnRidgeYieldOnly           18.80 0.16  -0.18
+maize           DE      XGBoostYieldOnly           18.21 0.15  -0.30
+maize           EL    SklearnRFYieldOnly           15.28 0.24   0.72
+maize           EL SklearnRidgeYieldOnly           18.05 0.30   0.60
+maize           EL      XGBoostYieldOnly           20.57 0.30   0.48
+maize           ES    SklearnRFYieldOnly           12.37 0.11   0.90
+maize           ES SklearnRidgeYieldOnly           11.13 0.11   0.90
+maize           ES      XGBoostYieldOnly           13.10 0.12   0.89
+maize           FR    SklearnRFYieldOnly           15.23 0.13   0.19
+maize           FR SklearnRidgeYieldOnly           13.52 0.12  -0.16
+maize           FR      XGBoostYieldOnly           16.25 0.14   0.22
+maize           HR    SklearnRFYieldOnly           24.03 0.21  -0.52
+maize           HR SklearnRidgeYieldOnly           32.94 0.33  -1.20
+maize           HR      XGBoostYieldOnly           34.76 0.29  -1.77
+maize           HU    SklearnRFYieldOnly           25.08 0.23  -1.61
+maize           HU SklearnRidgeYieldOnly           21.18 0.19  -0.87
+maize           HU      XGBoostYieldOnly           21.83 0.20  -0.96
+maize           IT    SklearnRFYieldOnly           19.54 0.14   0.67
+maize           IT SklearnRidgeYieldOnly           19.18 0.13   0.68
+maize           IT      XGBoostYieldOnly           20.54 0.15   0.57
+maize           LT    SklearnRFYieldOnly           26.94 0.25  -0.48
+maize           LT SklearnRidgeYieldOnly           28.18 0.27  -0.66
+maize           LT      XGBoostYieldOnly           29.16 0.24  -0.70
+maize           NL    SklearnRFYieldOnly           25.74 0.25  -0.75
+maize           NL SklearnRidgeYieldOnly           27.21 0.26  -0.81
+maize           NL      XGBoostYieldOnly           25.54 0.24  -0.27
+maize           PL    SklearnRFYieldOnly           16.14 0.13  -0.65
+maize           PL SklearnRidgeYieldOnly           16.40 0.14  -0.52
+maize           PL      XGBoostYieldOnly           17.25 0.14  -0.93
+maize           PT    SklearnRFYieldOnly           13.27 0.12   0.87
+maize           PT SklearnRidgeYieldOnly           10.68 0.09   0.91
+maize           PT      XGBoostYieldOnly            9.52 0.09   0.94
+maize           RO    SklearnRFYieldOnly           32.66 0.30  -1.83
+maize           RO SklearnRidgeYieldOnly           35.21 0.33  -1.51
+maize           RO      XGBoostYieldOnly           34.13 0.30  -2.01
+maize           SK    SklearnRFYieldOnly           23.31 0.19  -4.00
+maize           SK SklearnRidgeYieldOnly           21.95 0.18  -3.33
+maize           SK      XGBoostYieldOnly           22.91 0.20  -3.77
+wheat           AT    SklearnRFYieldOnly           16.16 0.13   0.27
+wheat           AT SklearnRidgeYieldOnly           18.16 0.17   0.11
+wheat           AT      XGBoostYieldOnly           15.34 0.14   0.14
+wheat           BE    SklearnRFYieldOnly            7.82 0.07   0.54
+wheat           BE SklearnRidgeYieldOnly            6.84 0.05   0.52
+wheat           BE      XGBoostYieldOnly            8.67 0.07   0.44
+wheat           CZ    SklearnRFYieldOnly           11.08 0.11  -5.05
+wheat           CZ SklearnRidgeYieldOnly            7.33 0.07  -1.84
+wheat           CZ      XGBoostYieldOnly           10.27 0.10  -4.43
+wheat           DE    SklearnRFYieldOnly           11.59 0.10   0.38
+wheat           DE SklearnRidgeYieldOnly           10.37 0.09   0.46
+wheat           DE      XGBoostYieldOnly           11.99 0.10   0.34
+wheat           DK    SklearnRFYieldOnly           12.27 0.12  -6.02
+wheat           DK SklearnRidgeYieldOnly           10.50 0.10  -4.14
+wheat           DK      XGBoostYieldOnly           11.60 0.11  -5.27
+wheat           EE    SklearnRFYieldOnly           30.67 0.29 -11.27
+wheat           EE SklearnRidgeYieldOnly           29.17 0.25  -7.44
+wheat           EE      XGBoostYieldOnly           29.41 0.27  -8.79
+wheat           EL    SklearnRFYieldOnly           16.70 0.14   0.44
+wheat           EL SklearnRidgeYieldOnly           17.11 0.13   0.43
+wheat           EL      XGBoostYieldOnly           18.86 0.16   0.29
+wheat           ES    SklearnRFYieldOnly           32.94 0.27   0.27
+wheat           ES SklearnRidgeYieldOnly           32.73 0.27   0.41
+wheat           ES      XGBoostYieldOnly           33.77 0.29   0.14
+wheat           FI    SklearnRFYieldOnly           11.77 0.11   0.03
+wheat           FI SklearnRidgeYieldOnly           12.50 0.12  -0.05
+wheat           FI      XGBoostYieldOnly           12.14 0.11   0.00
+wheat           FR    SklearnRFYieldOnly           11.24 0.10   0.78
+wheat           FR SklearnRidgeYieldOnly           10.96 0.10   0.82
+wheat           FR      XGBoostYieldOnly           11.47 0.10   0.77
+wheat           HR    SklearnRFYieldOnly           19.71 0.20   0.11
+wheat           HR SklearnRidgeYieldOnly            7.51 0.07   0.69
+wheat           HR      XGBoostYieldOnly            3.57 0.04   0.77
+wheat           HU    SklearnRFYieldOnly           12.79 0.11  -0.67
+wheat           HU SklearnRidgeYieldOnly           11.22 0.10  -0.09
+wheat           HU      XGBoostYieldOnly           12.42 0.12  -0.58
+wheat           IT    SklearnRFYieldOnly           18.28 0.20   0.69
+wheat           IT SklearnRidgeYieldOnly           17.93 0.17   0.70
+wheat           IT      XGBoostYieldOnly           19.33 0.19   0.67
+wheat           LT    SklearnRFYieldOnly           15.70 0.14   0.25
+wheat           LT SklearnRidgeYieldOnly           17.55 0.15  -0.21
+wheat           LT      XGBoostYieldOnly           19.88 0.15  -0.45
+wheat           LV    SklearnRFYieldOnly           13.43 0.13   0.37
+wheat           LV SklearnRidgeYieldOnly           10.85 0.10   0.23
+wheat           LV      XGBoostYieldOnly           19.61 0.17  -0.46
+wheat           NL    SklearnRFYieldOnly            8.53 0.07   0.32
+wheat           NL SklearnRidgeYieldOnly            7.71 0.07   0.48
+wheat           NL      XGBoostYieldOnly            8.60 0.07   0.20
+wheat           PL    SklearnRFYieldOnly           10.10 0.09   0.70
+wheat           PL SklearnRidgeYieldOnly            9.14 0.08   0.75
+wheat           PL      XGBoostYieldOnly            9.92 0.09   0.70
+wheat           PT    SklearnRFYieldOnly           28.52 0.21   0.29
+wheat           PT SklearnRidgeYieldOnly           24.10 0.18   0.47
+wheat           PT      XGBoostYieldOnly           29.35 0.21   0.39
+wheat           RO    SklearnRFYieldOnly           17.20 0.12  -0.32
+wheat           RO SklearnRidgeYieldOnly           18.62 0.14  -1.33
+wheat           RO      XGBoostYieldOnly           16.87 0.13  -0.47
+wheat           SE    SklearnRFYieldOnly           16.76 0.14  -0.13
+wheat           SE SklearnRidgeYieldOnly           24.10 0.22  -1.35
+wheat           SE      XGBoostYieldOnly           17.65 0.14  -0.29
+
+  -> /home/sant6886/cybench/AgML-CY-Bench/benchmark_comparison/02_baseline_results.csv
+
+========================================================================
+  Table 3 — per-(country, crop) ranked comparison
+========================================================================
+
+--- MAIZE × AT  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1      XGBoostYieldOnly baseline           12.59 0.10 -0.43          0.00            False             True
+    2    SklearnRFYieldOnly baseline           13.18 0.12 -0.38          0.59            False            False
+    3 SklearnRidgeYieldOnly baseline           13.42 0.12 -0.02          0.82            False            False
+    4        TimesFM_simple  timesfm           14.24 0.12  0.14          1.65             True            False
+
+--- MAIZE × BG  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1      XGBoostYieldOnly baseline           19.60 0.17 -0.49          0.00            False             True
+    2        TimesFM_simple  timesfm           19.96 0.18 -0.61          0.36             True            False
+    3    SklearnRFYieldOnly baseline           20.61 0.16 -0.12          1.01            False            False
+    4 SklearnRidgeYieldOnly baseline           22.75 0.20 -0.78          3.15            False            False
+
+--- MAIZE × CZ  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape     r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1    SklearnRFYieldOnly baseline           21.45 0.17 -15.35          0.00            False             True
+    2      XGBoostYieldOnly baseline           21.86 0.19 -15.54          0.41            False            False
+    3        TimesFM_simple  timesfm           22.40 0.22 -13.52          0.96             True            False
+    4 SklearnRidgeYieldOnly baseline           24.86 0.25 -17.27          3.41            False            False
+
+--- MAIZE × DE  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           16.90 0.14 -0.37          0.00             True             True
+    2    SklearnRFYieldOnly baseline           18.20 0.15 -0.27          1.31            False            False
+    3      XGBoostYieldOnly baseline           18.21 0.15 -0.30          1.32            False            False
+    4 SklearnRidgeYieldOnly baseline           18.80 0.16 -0.18          1.91            False            False
+
+--- MAIZE × EL  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           14.20 0.19 0.75          0.00             True             True
+    2    SklearnRFYieldOnly baseline           15.28 0.24 0.72          1.08            False            False
+    3 SklearnRidgeYieldOnly baseline           18.05 0.30 0.60          3.85            False            False
+    4      XGBoostYieldOnly baseline           20.57 0.30 0.48          6.37            False            False
+
+--- MAIZE × ES  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           11.13 0.11 0.90          0.00            False             True
+    2        TimesFM_simple  timesfm           11.19 0.09 0.90          0.06             True            False
+    3    SklearnRFYieldOnly baseline           12.37 0.11 0.90          1.24            False            False
+    4      XGBoostYieldOnly baseline           13.10 0.12 0.89          1.97            False            False
+
+--- MAIZE × FR  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           13.52 0.12 -0.16          0.00            False             True
+    2    SklearnRFYieldOnly baseline           15.23 0.13  0.19          1.71            False            False
+    3        TimesFM_simple  timesfm           15.65 0.15  0.30          2.13             True            False
+    4      XGBoostYieldOnly baseline           16.25 0.14  0.22          2.73            False            False
+
+--- MAIZE × HR  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           22.54 0.22 -0.20          0.00             True             True
+    2    SklearnRFYieldOnly baseline           24.03 0.21 -0.52          1.48            False            False
+    3 SklearnRidgeYieldOnly baseline           32.94 0.33 -1.20         10.40            False            False
+    4      XGBoostYieldOnly baseline           34.76 0.29 -1.77         12.22            False            False
+
+--- MAIZE × HU  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           15.74 0.14  0.04          0.00             True             True
+    2 SklearnRidgeYieldOnly baseline           21.18 0.19 -0.87          5.44            False            False
+    3      XGBoostYieldOnly baseline           21.83 0.20 -0.96          6.09            False            False
+    4    SklearnRFYieldOnly baseline           25.08 0.23 -1.61          9.34            False            False
+
+--- MAIZE × IT  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           19.18 0.13 0.68          0.00            False             True
+    2    SklearnRFYieldOnly baseline           19.54 0.14 0.67          0.35            False            False
+    3        TimesFM_simple  timesfm           19.77 0.12 0.67          0.59             True            False
+    4      XGBoostYieldOnly baseline           20.54 0.15 0.57          1.35            False            False
+
+--- MAIZE × LT  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1    SklearnRFYieldOnly baseline           26.94 0.25 -0.48          0.00            False             True
+    2 SklearnRidgeYieldOnly baseline           28.18 0.27 -0.66          1.24            False            False
+    3      XGBoostYieldOnly baseline           29.16 0.24 -0.70          2.22            False            False
+    4        TimesFM_simple  timesfm           31.18 0.28 -0.82          4.25             True            False
+
+--- MAIZE × NL  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1      XGBoostYieldOnly baseline           25.54 0.24 -0.27          0.00            False             True
+    2    SklearnRFYieldOnly baseline           25.74 0.25 -0.75          0.20            False            False
+    3 SklearnRidgeYieldOnly baseline           27.21 0.26 -0.81          1.68            False            False
+    4        TimesFM_simple  timesfm           32.39 0.31 -1.05          6.86             True            False
+
+--- MAIZE × PL  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           13.81 0.12 -0.33          0.00             True             True
+    2    SklearnRFYieldOnly baseline           16.14 0.13 -0.65          2.33            False            False
+    3 SklearnRidgeYieldOnly baseline           16.40 0.14 -0.52          2.59            False            False
+    4      XGBoostYieldOnly baseline           17.25 0.14 -0.93          3.44            False            False
+
+--- MAIZE × PT  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1      XGBoostYieldOnly baseline            9.52 0.09 0.94          0.00            False             True
+    2 SklearnRidgeYieldOnly baseline           10.68 0.09 0.91          1.16            False            False
+    3        TimesFM_simple  timesfm           10.79 0.07 0.92          1.26             True            False
+    4    SklearnRFYieldOnly baseline           13.27 0.12 0.87          3.74            False            False
+
+--- MAIZE × RO  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           28.42 0.25 -1.09          0.00             True             True
+    2    SklearnRFYieldOnly baseline           32.66 0.30 -1.83          4.25            False            False
+    3      XGBoostYieldOnly baseline           34.13 0.30 -2.01          5.71            False            False
+    4 SklearnRidgeYieldOnly baseline           35.21 0.33 -1.51          6.80            False            False
+
+--- MAIZE × SK  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           21.95 0.18 -3.33          0.00            False             True
+    2      XGBoostYieldOnly baseline           22.91 0.20 -3.77          0.95            False            False
+    3    SklearnRFYieldOnly baseline           23.31 0.19 -4.00          1.35            False            False
+    4        TimesFM_simple  timesfm           25.08 0.23 -2.91          3.13             True            False
+
+--- WHEAT × AT  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1      XGBoostYieldOnly baseline           15.34 0.14 0.14          0.00            False             True
+    2    SklearnRFYieldOnly baseline           16.16 0.13 0.27          0.82            False            False
+    3        TimesFM_simple  timesfm           16.85 0.13 0.19          1.50             True            False
+    4 SklearnRidgeYieldOnly baseline           18.16 0.17 0.11          2.82            False            False
+
+--- WHEAT × BE  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline            6.84 0.05 0.52          0.00            False             True
+    2    SklearnRFYieldOnly baseline            7.82 0.07 0.54          0.98            False            False
+    3        TimesFM_simple  timesfm            8.04 0.06 0.49          1.21             True            False
+    4      XGBoostYieldOnly baseline            8.67 0.07 0.44          1.83            False            False
+
+--- WHEAT × CZ  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline            7.33 0.07 -1.84          0.00            False             True
+    2        TimesFM_simple  timesfm            9.93 0.09 -2.69          2.60             True            False
+    3      XGBoostYieldOnly baseline           10.27 0.10 -4.43          2.94            False            False
+    4    SklearnRFYieldOnly baseline           11.08 0.11 -5.05          3.75            False            False
+
+--- WHEAT × DE  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           10.37 0.09 0.46          0.00            False             True
+    2        TimesFM_simple  timesfm           11.56 0.10 0.29          1.19             True            False
+    3    SklearnRFYieldOnly baseline           11.59 0.10 0.38          1.22            False            False
+    4      XGBoostYieldOnly baseline           11.99 0.10 0.34          1.62            False            False
+
+--- WHEAT × DK  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           10.50 0.10 -4.14          0.00            False             True
+    2        TimesFM_simple  timesfm           11.18 0.10 -4.22          0.68             True            False
+    3      XGBoostYieldOnly baseline           11.60 0.11 -5.27          1.10            False            False
+    4    SklearnRFYieldOnly baseline           12.27 0.12 -6.02          1.77            False            False
+
+--- WHEAT × EE  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape     r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           27.41 0.26  -7.96          0.00             True             True
+    2 SklearnRidgeYieldOnly baseline           29.17 0.25  -7.44          1.76            False            False
+    3      XGBoostYieldOnly baseline           29.41 0.27  -8.79          2.00            False            False
+    4    SklearnRFYieldOnly baseline           30.67 0.29 -11.27          3.26            False            False
+
+--- WHEAT × EL  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           15.54 0.10 0.56          0.00             True             True
+    2    SklearnRFYieldOnly baseline           16.70 0.14 0.44          1.16            False            False
+    3 SklearnRidgeYieldOnly baseline           17.11 0.13 0.43          1.57            False            False
+    4      XGBoostYieldOnly baseline           18.86 0.16 0.29          3.33            False            False
+
+--- WHEAT × ES  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           30.03 0.27 0.44          0.00             True             True
+    2 SklearnRidgeYieldOnly baseline           32.73 0.27 0.41          2.71            False            False
+    3    SklearnRFYieldOnly baseline           32.94 0.27 0.27          2.91            False            False
+    4      XGBoostYieldOnly baseline           33.77 0.29 0.14          3.75            False            False
+
+--- WHEAT × FI  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1    SklearnRFYieldOnly baseline           11.77 0.11  0.03          0.00            False             True
+    2        TimesFM_simple  timesfm           11.87 0.11  0.28          0.09             True            False
+    3      XGBoostYieldOnly baseline           12.14 0.11  0.00          0.36            False            False
+    4 SklearnRidgeYieldOnly baseline           12.50 0.12 -0.05          0.73            False            False
+
+--- WHEAT × FR  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           10.96 0.10 0.82          0.00            False             True
+    2    SklearnRFYieldOnly baseline           11.24 0.10 0.78          0.28            False            False
+    3      XGBoostYieldOnly baseline           11.47 0.10 0.77          0.51            False            False
+    4        TimesFM_simple  timesfm           12.18 0.11 0.77          1.22             True            False
+
+--- WHEAT × HR  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1      XGBoostYieldOnly baseline            3.57 0.04 0.77          0.00            False             True
+    2        TimesFM_simple  timesfm            5.15 0.04 0.93          1.57             True            False
+    3 SklearnRidgeYieldOnly baseline            7.51 0.07 0.69          3.93            False            False
+    4    SklearnRFYieldOnly baseline           19.71 0.20 0.11         16.14            False            False
+
+--- WHEAT × HU  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           11.22 0.10 -0.09          0.00            False             True
+    2      XGBoostYieldOnly baseline           12.42 0.12 -0.58          1.19            False            False
+    3    SklearnRFYieldOnly baseline           12.79 0.11 -0.67          1.56            False            False
+    4        TimesFM_simple  timesfm           13.81 0.13 -0.43          2.59             True            False
+
+--- WHEAT × IT  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           14.65 0.10 0.82          0.00             True             True
+    2 SklearnRidgeYieldOnly baseline           17.93 0.17 0.70          3.28            False            False
+    3    SklearnRFYieldOnly baseline           18.28 0.20 0.69          3.63            False            False
+    4      XGBoostYieldOnly baseline           19.33 0.19 0.67          4.68            False            False
+
+--- WHEAT × LT  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1    SklearnRFYieldOnly baseline           15.70 0.14  0.25          0.00            False             True
+    2 SklearnRidgeYieldOnly baseline           17.55 0.15 -0.21          1.86            False            False
+    3      XGBoostYieldOnly baseline           19.88 0.15 -0.45          4.18            False            False
+    4        TimesFM_simple  timesfm           21.53 0.19 -0.41          5.83             True            False
+
+--- WHEAT × LV  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 SklearnRidgeYieldOnly baseline           10.85 0.10  0.23          0.00            False             True
+    2        TimesFM_simple  timesfm           11.74 0.11  0.33          0.89             True            False
+    3    SklearnRFYieldOnly baseline           13.43 0.13  0.37          2.58            False            False
+    4      XGBoostYieldOnly baseline           19.61 0.17 -0.46          8.76            False            False
+
+--- WHEAT × NL  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm            6.24 0.05 0.53          0.00             True             True
+    2 SklearnRidgeYieldOnly baseline            7.71 0.07 0.48          1.47            False            False
+    3    SklearnRFYieldOnly baseline            8.53 0.07 0.32          2.29            False            False
+    4      XGBoostYieldOnly baseline            8.60 0.07 0.20          2.36            False            False
+
+--- WHEAT × PL  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm            8.84 0.07 0.74          0.00             True             True
+    2 SklearnRidgeYieldOnly baseline            9.14 0.08 0.75          0.29            False            False
+    3      XGBoostYieldOnly baseline            9.92 0.09 0.70          1.07            False            False
+    4    SklearnRFYieldOnly baseline           10.10 0.09 0.70          1.25            False            False
+
+--- WHEAT × PT  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape   r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           14.52 0.10 0.73          0.00             True             True
+    2 SklearnRidgeYieldOnly baseline           24.10 0.18 0.47          9.58            False            False
+    3    SklearnRFYieldOnly baseline           28.52 0.21 0.29         14.00            False            False
+    4      XGBoostYieldOnly baseline           29.35 0.21 0.39         14.83            False            False
+
+--- WHEAT × RO  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           16.03 0.13 -0.32          0.00             True             True
+    2      XGBoostYieldOnly baseline           16.87 0.13 -0.47          0.84            False            False
+    3    SklearnRFYieldOnly baseline           17.20 0.12 -0.32          1.18            False            False
+    4 SklearnRidgeYieldOnly baseline           18.62 0.14 -1.33          2.60            False            False
+
+--- WHEAT × SE  (ranked by normalized_rmse) ---
+ rank                 model   source normalized_rmse mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1        TimesFM_simple  timesfm           15.36 0.14 -0.06          0.00             True             True
+    2    SklearnRFYieldOnly baseline           16.76 0.14 -0.13          1.39            False            False
+    3      XGBoostYieldOnly baseline           17.65 0.14 -0.29          2.29            False            False
+    4 SklearnRidgeYieldOnly baseline           24.10 0.22 -1.35          8.73            False            False
+
+  -> /home/sant6886/cybench/AgML-CY-Bench/benchmark_comparison/03_comparison_summary.csv
+
+========================================================================
+  Table 4 — headline: best TimesFM vs. best baseline
+========================================================================
+ crop country_code best_timesfm_model best_timesfm_nrmse   best_baseline_model best_baseline_nrmse delta pct_gap        winner
+maize           AT     TimesFM_simple              14.24      XGBoostYieldOnly               12.59  1.65   13.07 baseline_wins
+maize           BG     TimesFM_simple              19.96      XGBoostYieldOnly               19.60  0.36    1.86 baseline_wins
+maize           CZ     TimesFM_simple              22.40    SklearnRFYieldOnly               21.45  0.96    4.46 baseline_wins
+maize           DE     TimesFM_simple              16.90    SklearnRFYieldOnly               18.20 -1.31   -7.19  timesfm_wins
+maize           EL     TimesFM_simple              14.20    SklearnRFYieldOnly               15.28 -1.08   -7.06  timesfm_wins
+maize           ES     TimesFM_simple              11.19 SklearnRidgeYieldOnly               11.13  0.06    0.52           tie
+maize           FR     TimesFM_simple              15.65 SklearnRidgeYieldOnly               13.52  2.13   15.75 baseline_wins
+maize           HR     TimesFM_simple              22.54    SklearnRFYieldOnly               24.03 -1.48   -6.17  timesfm_wins
+maize           HU     TimesFM_simple              15.74 SklearnRidgeYieldOnly               21.18 -5.44  -25.68  timesfm_wins
+maize           IT     TimesFM_simple              19.77 SklearnRidgeYieldOnly               19.18  0.59    3.06 baseline_wins
+maize           LT     TimesFM_simple              31.18    SklearnRFYieldOnly               26.94  4.25   15.77 baseline_wins
+maize           NL     TimesFM_simple              32.39      XGBoostYieldOnly               25.54  6.86   26.84 baseline_wins
+maize           PL     TimesFM_simple              13.81    SklearnRFYieldOnly               16.14 -2.33  -14.43  timesfm_wins
+maize           PT     TimesFM_simple              10.79      XGBoostYieldOnly                9.52  1.26   13.28 baseline_wins
+maize           RO     TimesFM_simple              28.42    SklearnRFYieldOnly               32.66 -4.25  -13.01  timesfm_wins
+maize           SK     TimesFM_simple              25.08 SklearnRidgeYieldOnly               21.95  3.13   14.24 baseline_wins
+wheat           AT     TimesFM_simple              16.85      XGBoostYieldOnly               15.34  1.50    9.81 baseline_wins
+wheat           BE     TimesFM_simple               8.04 SklearnRidgeYieldOnly                6.84  1.21   17.62 baseline_wins
+wheat           CZ     TimesFM_simple               9.93 SklearnRidgeYieldOnly                7.33  2.60   35.40 baseline_wins
+wheat           DE     TimesFM_simple              11.56 SklearnRidgeYieldOnly               10.37  1.19   11.46 baseline_wins
+wheat           DK     TimesFM_simple              11.18 SklearnRidgeYieldOnly               10.50  0.68    6.47 baseline_wins
+wheat           EE     TimesFM_simple              27.41 SklearnRidgeYieldOnly               29.17 -1.76   -6.03  timesfm_wins
+wheat           EL     TimesFM_simple              15.54    SklearnRFYieldOnly               16.70 -1.16   -6.96  timesfm_wins
+wheat           ES     TimesFM_simple              30.03 SklearnRidgeYieldOnly               32.73 -2.71   -8.27  timesfm_wins
+wheat           FI     TimesFM_simple              11.87    SklearnRFYieldOnly               11.77  0.09    0.78           tie
+wheat           FR     TimesFM_simple              12.18 SklearnRidgeYieldOnly               10.96  1.22   11.12 baseline_wins
+wheat           HR     TimesFM_simple               5.15      XGBoostYieldOnly                3.57  1.57   44.03 baseline_wins
+wheat           HU     TimesFM_simple              13.81 SklearnRidgeYieldOnly               11.22  2.59   23.04 baseline_wins
+wheat           IT     TimesFM_simple              14.65 SklearnRidgeYieldOnly               17.93 -3.28  -18.30  timesfm_wins
+wheat           LT     TimesFM_simple              21.53    SklearnRFYieldOnly               15.70  5.83   37.14 baseline_wins
+wheat           LV     TimesFM_simple              11.74 SklearnRidgeYieldOnly               10.85  0.89    8.22 baseline_wins
+wheat           NL     TimesFM_simple               6.24 SklearnRidgeYieldOnly                7.71 -1.47  -19.05  timesfm_wins
+wheat           PL     TimesFM_simple               8.84 SklearnRidgeYieldOnly                9.14 -0.29   -3.21  timesfm_wins
+wheat           PT     TimesFM_simple              14.52 SklearnRidgeYieldOnly               24.10 -9.58  -39.75  timesfm_wins
+wheat           RO     TimesFM_simple              16.03      XGBoostYieldOnly               16.87 -0.84   -4.98  timesfm_wins
+wheat           SE     TimesFM_simple              15.36    SklearnRFYieldOnly               16.76 -1.39   -8.31  timesfm_wins
+
+  -> /home/sant6886/cybench/AgML-CY-Bench/benchmark_comparison/04_headline.csv
+
+  Headline summary:
+  Datasets compared : 36
+  TimesFM wins      : 15
+  Baseline wins     : 19
+  Ties (≤1%)        : 2
+  pct_gap (TimesFM - best baseline, % of baseline nRMSE):
+    median = +2.46%   min = -39.75%   max = +44.03%

@@ -1,0 +1,62 @@
+# Data & benchmark outputs (large, regenerated at run time)
+cybench/data/
+cybench/output/
+
+# Results: gitignore CSVs + logs, but keep manifests + .gitkeep for provenance.
+results/**/*.log
+results/benchmarks/**/*.csv
+results/analysis/**/*.csv
+results/hypothesis_tests/**/*.csv
+results/**/*.txt
+# Keep manifests tracked so provenance is reviewable in git.
+!results/**/_manifest.json
+!results/**/.gitkeep
+
+# Legacy sample outputs — keep them tracked so README references still work.
+# (benchmark_comparison/ and benchmark_comparison_au/ are left as-is.)
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.python-version
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Packaging / build artifacts
+*.egg-info/
+*.egg
+dist/
+build/
+pip-wheel-metadata/
+
+# Model weights & large binaries
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Poetry: DO ship poetry.lock when present.
+# poetry.lock
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/

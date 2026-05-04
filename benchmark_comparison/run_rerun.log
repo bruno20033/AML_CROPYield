@@ -1,0 +1,952 @@
+
+========================================================================
+  [  1/17]  maize_EE
+========================================================================
+  OK  in 0.00 min
+
+========================================================================
+  [  2/17]  maize_FI
+========================================================================
+  OK  in 0.00 min
+
+========================================================================
+  [  3/17]  maize_IE
+========================================================================
+  OK  in 0.00 min
+
+========================================================================
+  [  4/17]  maize_LV
+========================================================================
+  OK  in 0.00 min
+
+========================================================================
+  [  5/17]  maize_SE
+========================================================================
+ See https://github.com/google-research/timesfm/blob/master/README.md for updated APIs.
+DEBUG:2026-04-18 14:03:44,783:jax._src.path:37: etils.epath was not found. Using pathlib for file I/O.
+Loaded PyTorch TimesFM, likely because python version is 3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0].
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 18893.26it/s]
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 7345.54it/s]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2213.35it/s]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+  OK  in 0.69 min
+
+========================================================================
+  [  6/17]  maize_BR
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+  OK  in 188.55 min
+
+========================================================================
+  [  7/17]  maize_DK
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+  OK  in 0.39 min
+
+========================================================================
+  [  8/17]  maize_HR
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+  OK  in 0.58 min
+
+========================================================================
+  [  9/17]  maize_MG
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+  OK  in 0.26 min
+
+========================================================================
+  [ 10/17]  maize_MW
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+  OK  in 0.20 min
+
+========================================================================
+  [ 11/17]  maize_MX
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+  OK  in 0.17 min
+
+========================================================================
+  [ 12/17]  maize_BF
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+  OK  in 1.27 min
+
+========================================================================
+  [ 13/17]  wheat_SK
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+  OK  in 0.02 min
+
+========================================================================
+  [ 14/17]  wheat_IE
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+  OK  in 0.14 min
+
+========================================================================
+  [ 15/17]  wheat_BG
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+  OK  in 0.34 min
+
+========================================================================
+  [ 16/17]  wheat_ES
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+  OK  in 1.58 min
+
+========================================================================
+  [ 17/17]  wheat_HR
+========================================================================
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+  OK  in 0.45 min
+
+========================================================================
+  Run summary
+========================================================================
+  completed : 17   skipped : 0   failed : 0
+  ok       maize_EE          0.00 min
+  ok       maize_FI          0.00 min
+  ok       maize_IE          0.00 min
+  ok       maize_LV          0.00 min
+  ok       maize_SE          0.69 min
+  ok       maize_BR        188.55 min
+  ok       maize_DK          0.39 min
+  ok       maize_HR          0.58 min
+  ok       maize_MG          0.26 min
+  ok       maize_MW          0.20 min
+  ok       maize_MX          0.17 min
+  ok       maize_BF          1.27 min
+  ok       wheat_SK          0.02 min
+  ok       wheat_IE          0.14 min
+  ok       wheat_BG          0.34 min
+  ok       wheat_ES          1.58 min
+  ok       wheat_HR          0.45 min
+
+  TOTAL wall-clock: 194.65 min
+
+========================================================================
+  Table 1 — TimesFM models (median over LOYO folds)
+========================================================================
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+ crop country_code           model normalized_rmse     mape               r2
+maize           SE     TimesFM_Cov           12.42     0.12              NaN
+maize           SE TimesFM_MLPhead       770990.64  7709.91              NaN
+maize           SE  TimesFM_simple           16.03     0.16              NaN
+maize           BR     TimesFM_Cov           49.50     0.89             0.44
+maize           BR TimesFM_MLPhead           66.38     2.21            -0.06
+maize           BR  TimesFM_simple           30.95     0.42             0.77
+maize           DK     TimesFM_Cov           21.88     0.22           -24.28
+maize           DK TimesFM_MLPhead       854455.77  8821.67  -18334334774.79
+maize           DK  TimesFM_simple           22.39     0.22            -8.23
+maize           HR     TimesFM_Cov           21.09     0.23            -0.09
+maize           HR TimesFM_MLPhead       917489.97  7628.75   -2304551761.78
+maize           HR  TimesFM_simple           22.29     0.20            -0.06
+maize           MG     TimesFM_Cov           16.77     0.16             0.93
+maize           MG TimesFM_MLPhead      1204385.04 16557.58    -379643678.42
+maize           MG  TimesFM_simple           16.87     0.11             0.93
+maize           MW     TimesFM_Cov           10.62     0.10             0.57
+maize           MW TimesFM_MLPhead      1192940.09 11698.20  -14219069531.88
+maize           MW  TimesFM_simple           15.51     0.16            -1.45
+maize           MX     TimesFM_Cov           58.78     0.70             0.20
+maize           MX TimesFM_MLPhead      1519882.49 20006.24    -815525473.72
+maize           MX  TimesFM_simple           43.25     0.31             0.56
+maize           BF     TimesFM_Cov           48.66     0.41            -0.40
+maize           BF TimesFM_MLPhead           48.86     0.63            -0.15
+maize           BF  TimesFM_simple           37.64     0.36             0.26
+wheat           SK     TimesFM_Cov           11.38     0.10            -0.00
+wheat           SK TimesFM_MLPhead      1357890.36 12426.46  -18916514322.27
+wheat           SK  TimesFM_simple           11.26     0.10             0.02
+wheat           IE     TimesFM_Cov           13.85     0.14          -257.76
+wheat           IE TimesFM_MLPhead      1186465.73 11864.66 -177575450041.86
+wheat           IE  TimesFM_simple           12.25     0.12          -220.08
+wheat           BG     TimesFM_Cov           29.85     0.28            -3.59
+wheat           BG TimesFM_MLPhead       498651.38  4691.88    -940190818.74
+wheat           BG  TimesFM_simple            9.58     0.08             0.68
+wheat           ES     TimesFM_Cov           31.86     0.29             0.26
+wheat           ES TimesFM_MLPhead           40.17     0.43            -0.26
+wheat           ES  TimesFM_simple           32.53     0.27            -0.03
+wheat           HR     TimesFM_Cov            8.40     0.07             0.85
+wheat           HR TimesFM_MLPhead       517457.90  5089.03    -675105216.14
+wheat           HR  TimesFM_simple           10.34     0.11             0.67
+
+  -> /home/sant6886/cybench/AgML-CY-Bench/benchmark_comparison/01_timesfm_results.csv
+
+========================================================================
+  Table 2 — published baselines (tables_march2025_v1_8.md) for these countries
+========================================================================
+ crop country_code             model   mape normalized_rmse       r2
+maize           BF AverageYieldModel  33.71           35.82     0.36
+maize           BF       LinearTrend  30.29           35.74     0.29
+maize           BF             RFRes  32.97           34.31     0.29
+maize           BF          RidgeRes  35.64           33.67     0.35
+maize           BF         SklearnRF  35.96           37.75     0.19
+maize           BF      SklearnRidge  59.99           68.05    -1.74
+maize           BR AverageYieldModel  54.10           42.87     0.53
+maize           BR       LinearTrend  45.30           36.86     0.65
+maize           BR             RFRes  47.72           37.29     0.64
+maize           BR          RidgeRes  42.90           37.58     0.64
+maize           BR         SklearnRF  83.76           56.83     0.17
+maize           BR      SklearnRidge 231.18          102.91    -1.74
+maize           DK AverageYieldModel  18.97           19.49   -16.44
+maize           DK       LinearTrend  18.97           19.49   -16.44
+maize           DK             RFRes  19.41           21.18   -12.49
+maize           DK          RidgeRes  28.72           30.75   -39.74
+maize           DK         SklearnRF  21.73           23.09    -4.77
+maize           DK      SklearnRidge  26.15           26.35   -20.53
+maize           HR AverageYieldModel  15.91           17.84     0.34
+maize           HR       LinearTrend  24.33           24.87    -1.45
+maize           HR             RFRes  24.29           27.35    -1.62
+maize           HR          RidgeRes  62.57           64.82   -19.05
+maize           HR         SklearnRF  19.30           20.73    -0.09
+maize           HR      SklearnRidge 148.43          143.85   -66.82
+maize           MG AverageYieldModel  11.64           13.97     0.95
+maize           MG       LinearTrend  11.77           13.99     0.95
+maize           MG             RFRes  10.79           13.57     0.96
+maize           MG          RidgeRes  21.34           14.41     0.95
+maize           MG         SklearnRF  29.51           31.86     0.76
+maize           MG      SklearnRidge 300.08          177.16    -6.37
+maize           MW AverageYieldModel  13.55           16.38    -0.34
+maize           MW       LinearTrend  13.55           16.38    -0.34
+maize           MW             RFRes  13.45           16.83    -0.39
+maize           MW          RidgeRes  38.05           42.94    -8.69
+maize           MW         SklearnRF  11.54           14.17    -0.69
+maize           MW      SklearnRidge  33.83           34.84    -6.29
+maize           MX AverageYieldModel  27.85           36.19     0.69
+maize           MX       LinearTrend  27.85           36.19     0.69
+maize           MX             RFRes  30.40           39.51     0.64
+maize           MX          RidgeRes  64.67           51.24     0.22
+maize           MX         SklearnRF  44.32           46.60     0.47
+maize           MX      SklearnRidge 154.15          127.41    -3.33
+maize           SE AverageYieldModel   9.94            9.94      NaN
+maize           SE       LinearTrend   9.94            9.94      NaN
+maize           SE             RFRes  10.60           10.60      NaN
+maize           SE          RidgeRes  31.39           31.39      NaN
+maize           SE         SklearnRF  10.60           10.60      NaN
+maize           SE      SklearnRidge  29.35           29.35      NaN
+wheat           BG AverageYieldModel  14.45           15.74     0.31
+wheat           BG       LinearTrend  10.90           13.26     0.40
+wheat           BG             RFRes  10.54           12.53     0.33
+wheat           BG          RidgeRes  41.89           42.74    -9.13
+wheat           BG         SklearnRF  14.27           17.05     0.38
+wheat           BG      SklearnRidge 248.16          238.84  -316.97
+wheat           ES AverageYieldModel  24.11           28.95     0.21
+wheat           ES       LinearTrend  26.29           30.19     0.09
+wheat           ES             RFRes  29.30           35.79     0.20
+wheat           ES          RidgeRes  45.65           46.82    -0.40
+wheat           ES         SklearnRF  28.27           34.43     0.24
+wheat           ES      SklearnRidge  50.41           57.96    -1.29
+wheat           HR AverageYieldModel   6.29            6.37     0.88
+wheat           HR       LinearTrend   6.62            7.96     0.82
+wheat           HR             RFRes   7.36            8.00     0.83
+wheat           HR          RidgeRes  14.49           15.69     0.29
+wheat           HR         SklearnRF   6.17            8.12     0.79
+wheat           HR      SklearnRidge  53.25           50.80    -6.40
+wheat           IE AverageYieldModel  14.74           14.74  -430.73
+wheat           IE       LinearTrend  14.74           14.74  -430.73
+wheat           IE             RFRes  13.74           13.74  -431.13
+wheat           IE          RidgeRes  54.99           54.99 -4133.93
+wheat           IE         SklearnRF  15.11           15.11  -412.37
+wheat           IE      SklearnRidge  30.18           30.29 -2818.95
+wheat           SK AverageYieldModel  10.48           10.57     0.13
+wheat           SK       LinearTrend  10.48           10.57     0.13
+wheat           SK             RFRes  10.62           10.71     0.11
+wheat           SK          RidgeRes  24.45           28.66    -5.36
+wheat           SK         SklearnRF  10.07           11.37    -0.00
+wheat           SK      SklearnRidge  21.22           23.81    -3.40
+
+  -> /home/sant6886/cybench/AgML-CY-Bench/benchmark_comparison/02_baseline_results.csv
+
+========================================================================
+  Table 3 — per-(country, crop) ranked comparison
+========================================================================
+
+--- MAIZE × BF  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse  mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1          RidgeRes baseline           33.67 35.64  0.35          0.00            False             True
+    2             RFRes baseline           34.31 32.97  0.29          0.64            False            False
+    3       LinearTrend baseline           35.74 30.29  0.29          2.07            False            False
+    4 AverageYieldModel baseline           35.82 33.71  0.36          2.15            False            False
+    5    TimesFM_simple  timesfm           37.64  0.36  0.26          3.97             True            False
+    6         SklearnRF baseline           37.75 35.96  0.19          4.08            False            False
+    7       TimesFM_Cov  timesfm           48.66  0.41 -0.40         14.99            False            False
+    8   TimesFM_MLPhead  timesfm           48.86  0.63 -0.15         15.19            False            False
+    9      SklearnRidge baseline           68.05 59.99 -1.74         34.38            False            False
+
+--- MAIZE × BR  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse   mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1    TimesFM_simple  timesfm           30.95   0.42  0.77          0.00             True             True
+    2       LinearTrend baseline           36.86  45.30  0.65          5.91            False            False
+    3             RFRes baseline           37.29  47.72  0.64          6.33            False            False
+    4          RidgeRes baseline           37.58  42.90  0.64          6.62            False            False
+    5 AverageYieldModel baseline           42.87  54.10  0.53         11.91            False            False
+    6       TimesFM_Cov  timesfm           49.50   0.89  0.44         18.55            False            False
+    7         SklearnRF baseline           56.83  83.76  0.17         25.88            False            False
+    8   TimesFM_MLPhead  timesfm           66.38   2.21 -0.06         35.42            False            False
+    9      SklearnRidge baseline          102.91 231.18 -1.74         71.95            False            False
+
+--- MAIZE × DK  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse    mape              r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 AverageYieldModel baseline           19.49   18.97          -16.44          0.00            False             True
+    1       LinearTrend baseline           19.49   18.97          -16.44          0.00            False            False
+    3             RFRes baseline           21.18   19.41          -12.49          1.69            False            False
+    4       TimesFM_Cov  timesfm           21.88    0.22          -24.28          2.39             True            False
+    5    TimesFM_simple  timesfm           22.39    0.22           -8.23          2.90            False            False
+    6         SklearnRF baseline           23.09   21.73           -4.77          3.60            False            False
+    7      SklearnRidge baseline           26.35   26.15          -20.53          6.86            False            False
+    8          RidgeRes baseline           30.75   28.72          -39.74         11.26            False            False
+    9   TimesFM_MLPhead  timesfm       854455.77 8821.67 -18334334774.79     854436.28            False            False
+
+--- MAIZE × HR  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse    mape             r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 AverageYieldModel baseline           17.84   15.91           0.34          0.00            False             True
+    2         SklearnRF baseline           20.73   19.30          -0.09          2.89            False            False
+    3       TimesFM_Cov  timesfm           21.09    0.23          -0.09          3.25             True            False
+    4    TimesFM_simple  timesfm           22.29    0.20          -0.06          4.45            False            False
+    5       LinearTrend baseline           24.87   24.33          -1.45          7.03            False            False
+    6             RFRes baseline           27.35   24.29          -1.62          9.51            False            False
+    7          RidgeRes baseline           64.82   62.57         -19.05         46.98            False            False
+    8      SklearnRidge baseline          143.85  148.43         -66.82        126.01            False            False
+    9   TimesFM_MLPhead  timesfm       917489.97 7628.75 -2304551761.78     917472.13            False            False
+
+--- MAIZE × MG  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse     mape            r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1             RFRes baseline           13.57    10.79          0.96          0.00            False             True
+    2 AverageYieldModel baseline           13.97    11.64          0.95          0.40            False            False
+    3       LinearTrend baseline           13.99    11.77          0.95          0.42            False            False
+    4          RidgeRes baseline           14.41    21.34          0.95          0.84            False            False
+    5       TimesFM_Cov  timesfm           16.77     0.16          0.93          3.20             True            False
+    6    TimesFM_simple  timesfm           16.87     0.11          0.93          3.30            False            False
+    7         SklearnRF baseline           31.86    29.51          0.76         18.29            False            False
+    8      SklearnRidge baseline          177.16   300.08         -6.37        163.59            False            False
+    9   TimesFM_MLPhead  timesfm      1204385.04 16557.58 -379643678.42    1204371.47            False            False
+
+--- MAIZE × MW  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse     mape              r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1       TimesFM_Cov  timesfm           10.62     0.10            0.57          0.00             True             True
+    2         SklearnRF baseline           14.17    11.54           -0.69          3.55            False            False
+    3    TimesFM_simple  timesfm           15.51     0.16           -1.45          4.89            False            False
+    4 AverageYieldModel baseline           16.38    13.55           -0.34          5.76            False            False
+    4       LinearTrend baseline           16.38    13.55           -0.34          5.76            False            False
+    6             RFRes baseline           16.83    13.45           -0.39          6.21            False            False
+    7      SklearnRidge baseline           34.84    33.83           -6.29         24.22            False            False
+    8          RidgeRes baseline           42.94    38.05           -8.69         32.32            False            False
+    9   TimesFM_MLPhead  timesfm      1192940.09 11698.20 -14219069531.88    1192929.47            False            False
+
+--- MAIZE × MX  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse     mape            r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 AverageYieldModel baseline           36.19    27.85          0.69          0.00            False             True
+    1       LinearTrend baseline           36.19    27.85          0.69          0.00            False            False
+    3             RFRes baseline           39.51    30.40          0.64          3.32            False            False
+    4    TimesFM_simple  timesfm           43.25     0.31          0.56          7.06             True            False
+    5         SklearnRF baseline           46.60    44.32          0.47         10.41            False            False
+    6          RidgeRes baseline           51.24    64.67          0.22         15.05            False            False
+    7       TimesFM_Cov  timesfm           58.78     0.70          0.20         22.59            False            False
+    8      SklearnRidge baseline          127.41   154.15         -3.33         91.22            False            False
+    9   TimesFM_MLPhead  timesfm      1519882.49 20006.24 -815525473.72    1519846.30            False            False
+
+--- MAIZE × SE  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse    mape  r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 AverageYieldModel baseline            9.94    9.94 NaN          0.00            False             True
+    1       LinearTrend baseline            9.94    9.94 NaN          0.00            False            False
+    3             RFRes baseline           10.60   10.60 NaN          0.66            False            False
+    3         SklearnRF baseline           10.60   10.60 NaN          0.66            False            False
+    5       TimesFM_Cov  timesfm           12.42    0.12 NaN          2.48             True            False
+    6    TimesFM_simple  timesfm           16.03    0.16 NaN          6.09            False            False
+    7      SklearnRidge baseline           29.35   29.35 NaN         19.41            False            False
+    8          RidgeRes baseline           31.39   31.39 NaN         21.45            False            False
+    9   TimesFM_MLPhead  timesfm       770990.64 7709.91 NaN     770980.70            False            False
+
+--- WHEAT × BG  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse    mape            r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1    TimesFM_simple  timesfm            9.58    0.08          0.68          0.00             True             True
+    2             RFRes baseline           12.53   10.54          0.33          2.95            False            False
+    3       LinearTrend baseline           13.26   10.90          0.40          3.68            False            False
+    4 AverageYieldModel baseline           15.74   14.45          0.31          6.16            False            False
+    5         SklearnRF baseline           17.05   14.27          0.38          7.47            False            False
+    6       TimesFM_Cov  timesfm           29.85    0.28         -3.59         20.28            False            False
+    7          RidgeRes baseline           42.74   41.89         -9.13         33.16            False            False
+    8      SklearnRidge baseline          238.84  248.16       -316.97        229.26            False            False
+    9   TimesFM_MLPhead  timesfm       498651.38 4691.88 -940190818.74     498641.80            False            False
+
+--- WHEAT × ES  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse  mape    r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 AverageYieldModel baseline           28.95 24.11  0.21          0.00            False             True
+    2       LinearTrend baseline           30.19 26.29  0.09          1.24            False            False
+    3       TimesFM_Cov  timesfm           31.86  0.29  0.26          2.91             True            False
+    4    TimesFM_simple  timesfm           32.53  0.27 -0.03          3.58            False            False
+    5         SklearnRF baseline           34.43 28.27  0.24          5.48            False            False
+    6             RFRes baseline           35.79 29.30  0.20          6.84            False            False
+    7   TimesFM_MLPhead  timesfm           40.17  0.43 -0.26         11.22            False            False
+    8          RidgeRes baseline           46.82 45.65 -0.40         17.87            False            False
+    9      SklearnRidge baseline           57.96 50.41 -1.29         29.01            False            False
+
+--- WHEAT × HR  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse    mape            r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 AverageYieldModel baseline            6.37    6.29          0.88          0.00            False             True
+    2       LinearTrend baseline            7.96    6.62          0.82          1.59            False            False
+    3             RFRes baseline            8.00    7.36          0.83          1.63            False            False
+    4         SklearnRF baseline            8.12    6.17          0.79          1.75            False            False
+    5       TimesFM_Cov  timesfm            8.40    0.07          0.85          2.03             True            False
+    6    TimesFM_simple  timesfm           10.34    0.11          0.67          3.97            False            False
+    7          RidgeRes baseline           15.69   14.49          0.29          9.32            False            False
+    8      SklearnRidge baseline           50.80   53.25         -6.40         44.43            False            False
+    9   TimesFM_MLPhead  timesfm       517457.90 5089.03 -675105216.14     517451.53            False            False
+
+--- WHEAT × IE  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse     mape               r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1    TimesFM_simple  timesfm           12.25     0.12          -220.08          0.00             True             True
+    2             RFRes baseline           13.74    13.74          -431.13          1.49            False            False
+    3       TimesFM_Cov  timesfm           13.85     0.14          -257.76          1.59            False            False
+    4 AverageYieldModel baseline           14.74    14.74          -430.73          2.49            False            False
+    4       LinearTrend baseline           14.74    14.74          -430.73          2.49            False            False
+    6         SklearnRF baseline           15.11    15.11          -412.37          2.86            False            False
+    7      SklearnRidge baseline           30.29    30.18         -2818.95         18.04            False            False
+    8          RidgeRes baseline           54.99    54.99         -4133.93         42.74            False            False
+    9   TimesFM_MLPhead  timesfm      1186465.73 11864.66 -177575450041.86    1186453.48            False            False
+
+--- WHEAT × SK  (ranked by normalized_rmse) ---
+ rank             model   source normalized_rmse     mape              r2 delta_vs_best  is_best_timesfm  is_best_overall
+    1 AverageYieldModel baseline           10.57    10.48            0.13          0.00            False             True
+    1       LinearTrend baseline           10.57    10.48            0.13          0.00            False            False
+    3             RFRes baseline           10.71    10.62            0.11          0.14            False            False
+    4    TimesFM_simple  timesfm           11.26     0.10            0.02          0.69             True            False
+    5         SklearnRF baseline           11.37    10.07           -0.00          0.80            False            False
+    6       TimesFM_Cov  timesfm           11.38     0.10           -0.00          0.81            False            False
+    7      SklearnRidge baseline           23.81    21.22           -3.40         13.24            False            False
+    8          RidgeRes baseline           28.66    24.45           -5.36         18.09            False            False
+    9   TimesFM_MLPhead  timesfm      1357890.36 12426.46 -18916514322.27    1357879.79            False            False
+
+  -> /home/sant6886/cybench/AgML-CY-Bench/benchmark_comparison/03_comparison_summary.csv
+
+========================================================================
+  Table 4 — headline: best TimesFM vs. best baseline
+========================================================================
+ crop country_code best_timesfm_model best_timesfm_nrmse best_baseline_model best_baseline_nrmse delta pct_gap        winner
+maize           BF     TimesFM_simple              37.64            RidgeRes               33.67  3.97   11.80 baseline_wins
+maize           BR     TimesFM_simple              30.95         LinearTrend               36.86 -5.91  -16.02  timesfm_wins
+maize           DK        TimesFM_Cov              21.88   AverageYieldModel               19.49  2.39   12.27 baseline_wins
+maize           HR        TimesFM_Cov              21.09   AverageYieldModel               17.84  3.25   18.19 baseline_wins
+maize           MG        TimesFM_Cov              16.77               RFRes               13.57  3.20   23.58 baseline_wins
+maize           MW        TimesFM_Cov              10.62           SklearnRF               14.17 -3.55  -25.07  timesfm_wins
+maize           MX     TimesFM_simple              43.25   AverageYieldModel               36.19  7.06   19.51 baseline_wins
+maize           SE        TimesFM_Cov              12.42   AverageYieldModel                9.94  2.48   24.93 baseline_wins
+wheat           BG     TimesFM_simple               9.58               RFRes               12.53 -2.95  -23.58  timesfm_wins
+wheat           ES        TimesFM_Cov              31.86   AverageYieldModel               28.95  2.91   10.06 baseline_wins
+wheat           HR        TimesFM_Cov               8.40   AverageYieldModel                6.37  2.03   31.81 baseline_wins
+wheat           IE     TimesFM_simple              12.25               RFRes               13.74 -1.49  -10.82  timesfm_wins
+wheat           SK     TimesFM_simple              11.26   AverageYieldModel               10.57  0.69    6.54 baseline_wins
+
+  -> /home/sant6886/cybench/AgML-CY-Bench/benchmark_comparison/04_headline.csv
+
+  Headline summary:
+  Datasets compared : 13
+  TimesFM wins      : 4
+  Baseline wins     : 9
+  Ties (≤1%)        : 0
+  pct_gap (TimesFM - best baseline, % of baseline nRMSE):
+    median = +11.80%   min = -25.07%   max = +31.81%

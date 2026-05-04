@@ -1,0 +1,26 @@
+\begin{table}[h]
+\centering
+\footnotesize
+\caption{Performance by crop on the data-release OOD slice (2021--2023). Reference model (TimesFM\_simple) highlighted. Bold = best per (crop, metric) column.}
+\label{tab:A:oodrelease}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{Maize} & \multicolumn{3}{c}{Wheat} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Model & nRMSE (\%) & MAPE (\%) & MAE (t/ha) & nRMSE (\%) & MAPE (\%) & MAE (t/ha) \\
+\midrule
+\multicolumn{7}{l}{\itshape Foundation Model (Zero-Shot)} \\
+\rowcolor{gray!15} TimesFM\_simple & \textbf{16.49} & \textbf{16.15} & 1.24 & \textbf{18.70} & \textbf{18.77} & \textbf{0.67} \\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\itshape Baseline} \\
+AverageYieldModel & 21.05 & 19.69 & 1.77 & 20.89 & 20.19 & 0.78 \\
+\addlinespace[2pt]
+\multicolumn{7}{l}{\itshape Machine Learning} \\
+SklearnRidgeYieldOnly & 16.72 & 17.23 & 1.25 & 19.74 & 20.40 & 0.68 \\
+\addlinespace[2pt]
+SklearnRFYieldOnly & 16.53 & 16.63 & \textbf{1.24} & 19.84 & 20.82 & 0.70 \\
+\addlinespace[2pt]
+XGBoostYieldOnly & 16.90 & 17.05 & 1.27 & 20.02 & 20.95 & 0.71 \\
+\bottomrule
+\end{tabular}
+\end{table}

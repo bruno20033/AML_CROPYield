@@ -1,0 +1,18 @@
+\begin{table}[h]
+\centering
+\small
+\caption{Diebold--Mariano test results: TSFM (reference = TimesFM\_simple) win rates against each baseline class, pooled across three temporal slices and three loss functions (squared, APE, MAE). No tie tolerance; cells are classified by the sign of the DM statistic. ``Total'' counts directional wins; ``$p<0.05$'' counts significant wins under the HLN small-sample corrected test. Baseline group: AverageYieldModel. ML group: SklearnRidgeYieldOnly, SklearnRFYieldOnly, XGBoostYieldOnly.}
+\label{tab:C:dm-winrate}
+\begin{tabular}{lcc}
+\toprule
+ & \multicolumn{2}{c}{TSFM wins} \\
+\cmidrule(lr){2-3}
+Comparison & Total & $p < 0.05$ \\
+\midrule
+vs Baseline (AverageYieldModel) & 9/9 & 9/9 \\
+vs ML (Ridge, RF, XGBoost)      & 27/27 & 22/27 \\
+\midrule
+\textbf{Total} & \textbf{36/36} & \textbf{31/36} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+DEBUG:2026-04-19 15:41:10,807:jax._src.path:37: etils.epath was not found. Using pathlib for file I/O.
+
+========================================================================
+  [  1/1]  wheat_AU
+========================================================================
+ See https://github.com/google-research/timesfm/blob/master/README.md for updated APIs.
+Loaded PyTorch TimesFM, likely because python version is 3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0].
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 17647.84it/s]
+  ok in 0.30 min — wrote [2021, 2022, 2023, 2024], skipped {}
+
+
+========================================================================
+  TOTAL: 0.30 min
+========================================================================
+  ok: 1 / 1
+    ok       wheat_AU: wrote [2021, 2022, 2023, 2024]

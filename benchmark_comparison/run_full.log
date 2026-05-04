@@ -1,0 +1,265 @@
+DEBUG:2026-04-17 18:01:41,977:jax._src.path:37: etils.epath was not found. Using pathlib for file I/O.
+Discovered 71 datasets under /home/sant6886/cybench/AgML-CY-Bench/cybench/data
+   maize_AO
+   maize_AR
+   maize_AT
+   maize_BE
+   maize_BF
+   maize_BG
+   maize_BR
+   maize_CN
+   maize_CZ
+   maize_DE
+   maize_DK
+   maize_EE
+   maize_EL
+   maize_ES
+   maize_ET
+   maize_FI
+   maize_FR
+   maize_HR
+   maize_HU
+   maize_IE
+   maize_IN
+   maize_IT
+   maize_LS
+   maize_LT
+   maize_LV
+   maize_MG
+   maize_ML
+   maize_MW
+   maize_MX
+   maize_MZ
+   maize_NE
+   maize_NL
+   maize_PL
+   maize_PT
+   maize_RO
+   maize_SE
+   maize_SK
+   maize_SN
+   maize_TD
+   maize_US
+   maize_ZA
+   maize_ZM
+   wheat_AR
+   wheat_AT
+   wheat_AU
+   wheat_BE
+   wheat_BG
+   wheat_BR
+   wheat_CN
+   wheat_CZ
+   wheat_DE
+   wheat_DK
+   wheat_EE
+   wheat_EL
+   wheat_ES
+   wheat_FI
+   wheat_FR
+   wheat_HR
+   wheat_HU
+   wheat_IE
+   wheat_IN
+   wheat_IT
+   wheat_LT
+   wheat_LV
+   wheat_NL
+   wheat_PL
+   wheat_PT
+   wheat_RO
+   wheat_SE
+   wheat_SK
+   wheat_US
+
+========================================================================
+  [  1/71]  maize_AO
+========================================================================
+ See https://github.com/google-research/timesfm/blob/master/README.md for updated APIs.
+Loaded PyTorch TimesFM, likely because python version is 3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0].
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 9341.43it/s]
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 4723.32it/s]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 5414.33it/s]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/sklearn/metrics/_regression.py:1266: UndefinedMetricWarning: R^2 score is not well-defined with less than two samples.
+  warnings.warn(msg, UndefinedMetricWarning)
+/home/sant6886/cybench/AgML-CY-Bench/cybench/evaluation/eval.py:156: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  return pearsonr(y_true, y_pred)[0]
+  OK  in 1.19 min
+
+========================================================================
+  [  2/71]  maize_AR
+========================================================================
+  OK  in 15.56 min
+
+========================================================================
+  [  3/71]  maize_AT
+========================================================================
+  OK  in 0.98 min
+
+========================================================================
+  [  4/71]  maize_BE
+========================================================================
+  OK  in 0.56 min
+
+========================================================================
+  [  5/71]  maize_BF
+========================================================================
+  OK  in 1.50 min
+
+========================================================================
+  [  6/71]  maize_BG
+========================================================================
+  OK  in 0.85 min
+
+========================================================================
+  [  7/71]  maize_BR
+========================================================================
+  FAILED after 31.54 min: [Errno 28] No space left on device
+OSError: [Errno 28] No space left on device
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sant6886/cybench/AgML-CY-Bench/compare_timesfm_vs_baselines.py", line 119, in run_timesfm
+    run_benchmark(
+  File "/home/sant6886/cybench/AgML-CY-Bench/cybench/runs/run_benchmark_fast.py", line 225, in run_benchmark
+    df.to_csv(os.path.join(path_results, f"{dataset_name}_year_{test_year}.csv"))
+  File "/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda/envs/nlp_env25S/lib/python3.11/site-packages/pandas/core/generic.py", line 3967, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device
+
+
+========================================================================
+  [  8/71]  maize_CN
+========================================================================
+  FAILED after 0.00 min: [Errno 28] No space left on device: '/home/sant6886/cybench/AgML-CY-Bench/cybench/output/runs/timesfm_only_maize_CN'
+Traceback (most recent call last):
+  File "/home/sant6886/cybench/AgML-CY-Bench/compare_timesfm_vs_baselines.py", line 119, in run_timesfm
+    run_benchmark(
+  File "/home/sant6886/cybench/AgML-CY-Bench/cybench/runs/run_benchmark_fast.py", line 156, in run_benchmark
+    os.makedirs(path_results, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+OSError: [Errno 28] No space left on device: '/home/sant6886/cybench/AgML-CY-Bench/cybench/output/runs/timesfm_only_maize_CN'
+
+
+========================================================================
+  [  9/71]  maize_CZ
+========================================================================
+  FAILED after 0.00 min: [Errno 28] No space left on device: '/home/sant6886/cybench/AgML-CY-Bench/cybench/output/runs/timesfm_only_maize_CZ'
+Traceback (most recent call last):
+  File "/home/sant6886/cybench/AgML-CY-Bench/compare_timesfm_vs_baselines.py", line 119, in run_timesfm
+    run_benchmark(
+  File "/home/sant6886/cybench/AgML-CY-Bench/cybench/runs/run_benchmark_fast.py", line 156, in run_benchmark
+    os.makedirs(path_results, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+OSError: [Errno 28] No space left on device: '/home/sant6886/cybench/AgML-CY-Bench/cybench/output/runs/timesfm_only_maize_CZ'
+
+
+========================================================================
+  [ 10/71]  maize_DE
+========================================================================
+  FAILED after 0.00 min: [Errno 28] No space left on device: '/home/sant6886/cybench/AgML-CY-Bench/cybench/output/runs/timesfm_only_maize_DE'
+Traceback (most recent call last):
+  File "/home/sant6886/cybench/AgML-CY-Bench/compare_timesfm_vs_baseline

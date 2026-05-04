@@ -1,0 +1,2 @@
+crop,country_code,best_timesfm_model,best_timesfm_nrmse,best_baseline_model,best_baseline_nrmse,delta,pct_gap,winner
+wheat,AU,TimesFM_simple,39.1819,SklearnRFYieldOnly,35.3908,3.791,10.71,baseline_wins

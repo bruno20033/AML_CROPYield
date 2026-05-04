@@ -1,0 +1,4 @@
+crop,country_code,model,normalized_rmse,mape,r2
+wheat,AU,SklearnRFYieldOnly,35.3908,0.3798,0.1673
+wheat,AU,SklearnRidgeYieldOnly,36.1516,0.389,0.0895
+wheat,AU,XGBoostYieldOnly,37.0862,0.3731,0.1466

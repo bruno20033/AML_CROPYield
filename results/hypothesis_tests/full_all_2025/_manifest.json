@@ -1,0 +1,96 @@
+{
+  "script": "hypothesis_testing",
+  "version": "0.1.0",
+  "run_name": "full_all_2025",
+  "country_groups": {
+    "EU": [
+      "AT",
+      "BE",
+      "BG",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FI",
+      "FR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LV",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+    ],
+    "AU": [
+      "AU"
+    ],
+    "US": [
+      "US"
+    ]
+  },
+  "countries": [
+    "AT",
+    "AU",
+    "BE",
+    "BG",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "EL",
+    "ES",
+    "FI",
+    "FR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LV",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+  ],
+  "crops": [
+    "maize",
+    "wheat"
+  ],
+  "year_range": null,
+  "models": [
+    "TimesFM_simple",
+    "AverageYieldModel",
+    "SklearnRidgeYieldOnly",
+    "SklearnRFYieldOnly",
+    "XGBoostYieldOnly"
+  ],
+  "git_hash": "379b75a",
+  "git_dirty": true,
+  "started_at": "2026-04-21T12:00:37+00:00",
+  "extra": {
+    "benchmark_dir": "/home/sant6886/cybench/timesfm_benchmarking_fixed/results/benchmarks/full_all_2025",
+    "loss": "mae",
+    "horizon": 1,
+    "alpha_sig": 0.05,
+    "n_datasets": 44
+  },
+  "comparators": [
+    "AverageYieldModel",
+    "SklearnRidgeYieldOnly",
+    "SklearnRFYieldOnly",
+    "XGBoostYieldOnly"
+  ],
+  "finished_at": "2026-04-21T12:00:38+00:00"
+}
