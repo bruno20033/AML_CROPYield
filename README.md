@@ -173,14 +173,8 @@ Run `/opt/anaconda/bin/python -m src.data_loader --list` to see exactly what's a
 
 ## Robustness check (Dataset 2)
 
-A secondary analysis tests whether TimesFM's advantage holds against the *covariate-using* CY-Bench baselines (Ridge, Random Forest, LSTM, InceptionTime), using a country-level paired t-test on per-(crop, country) median nRMSE and MAPE. The output corresponds to Table C.full in the paper.
+A secondary analysis tests whether TimesFM's advantage holds against the *covariate-using* CY-Bench baselines (Ridge, Random Forest, LSTM, InceptionTime).
 
-### Inputs needed
-
-| File | What it is | Where to get it |
-|---|---|---|
-| `tables_aug2024.md` | Published per-country median nRMSE / MAPE for the four covariate-using baselines | Already in this repo at `results_baselines/tables/tables_aug2024.md`. Mirror of [the AgML-CY-Bench leaderboard table](https://github.com/WUR-AI/AgML-CY-Bench/blob/main/results_baselines/tables/tables_aug2024.md). |
-| `01_timesfm_results.csv` | TimesFM_simple per-country median nRMSE / MAPE on the full CY-Bench scope | Produced by running the TimesFM pipeline on the full CY-Bench dataset within an `AgML-CY-Bench` checkout (not in this repo). |
 
 ### Setup
 
@@ -193,37 +187,25 @@ A secondary analysis tests whether TimesFM's advantage holds against the *covari
 
 2. Download the full CY-Bench dataset (Zenodo [DOI 10.5281/zenodo.11502142](https://doi.org/10.5281/zenodo.11502142)) into `AgML-CY-Bench/cybench/data/` per the upstream README.
 
-3. Produce the TimesFM per-country medians:
-
-   ```bash
-   cd AgML-CY-Bench
-   poetry install
-   # Output lands at AgML-CY-Bench/my_results/run_<YYYY_MM_DD>/01_timesfm_results.csv
-   poetry run python compare_timesfm_vs_baselines.py --datasets all
-   ```
-
-### Run the test
-
-The hardcoded paths in `scripts/dm_robustness_country_level.py` assume the layout `/path/to/parent/{timesfm_benchmarking_fixed, AgML-CY-Bench}/`. If your checkout differs, edit the `ROOT`, `TIMESFM_CSV`, and `BASELINES_MD` constants at the top of the script.
-
+3. Copy the TimesFM_simple.py file 
+from cybench.models.model import BaseModel
+from cybench.runs.run_benchmark import run_benchmark
 ```bash
-python scripts/dm_robustness_country_level.py
+
+insert here: TimesFM_simple.py
+
+run_name = <run_name>
+
+result = run_benchmark(run_name=run_name, 
+                       model_name="my_model",
+                       model_constructor=MyModel,
+                       model_init_kwargs: <int args>,
+                       model_fit_kwargs: <fit params>)
+
+metrics = ["normalized_rmse", "mape", "r2"]
+df_metrics = result["df_metrics"].reset_index()
+print(df_metrics.groupby("model").agg({ m : "mean" for m in metrics }))
 ```
-
-### Output
-
-The script prints a per-comparator paired t-test table (4 baselines × 2 losses × 3 partitions = 24 rows: pooled, maize, wheat). Significance reported as `*` for p<0.05, `**` for p<0.01, `***` for p<0.001; cells with p≥0.05 report the numeric p-value.
-
-### Optional: residual-distribution diagnostic
-
-`scripts/plot_residual_distributions_ood.py` produces the diagnostic figure illustrating why squared error and APE diverge for the Random Forest comparator on the data-release OOD slice. Same input dependencies as above.
-
-## Legacy artifacts (kept for reference)
-
-- `compare_timesfm_vs_baselines.py` — original monolithic driver. Still works if you have the old `cybench/data/<crop>/<country>/` tree set up. Use the three-script flow for new work.
-- `benchmark_comparison/`, `benchmark_comparison_au/` — sample outputs from past runs.
-
-## Credits
 
 - **CY-Bench** — [WUR-AI/AgML-CY-Bench](https://github.com/WUR-AI/AgML-CY-Bench).
 - **TimesFM** — [google-research/timesfm](https://github.com/google-research/timesfm).
